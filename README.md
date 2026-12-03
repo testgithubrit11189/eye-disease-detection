@@ -31,4 +31,4 @@ Nginx
 
 
 # Project demo 
-Go to this link (https://drive.google.com/file/d/1W8cHNJt8ZoVrtLy9uLRgY5UxWILmwENQ/view?usp=drive_link)
+Go to this link (https://drive.google.com/file/d/1joYxkxyW_AgjatCJWfaZ2fMSqWTtOK4T/view?usp=sharing)
